@@ -1,0 +1,55 @@
+RTL Desktop Helper — רישיון שימוש
+Copyright (c) 2026. כל הזכויות שמורות.
+
+הרשאת שימוש
+-----------
+מותר להוריד, להתקין ולהשתמש באפליקציה "RTL Desktop Helper" ללא תשלום,
+לשימוש אישי. ההרשאה ניתנת עבור הקובץ המהודר (האפליקציה) בלבד.
+
+הגבלות
+------
+אלא אם התקבלה הרשאה מפורשת בכתב מבעל הזכויות, אסור:
+- להעתיק, לשנות, לתרגם, לבצע הנדסה לאחור או ליצור יצירות נגזרות מהקוד;
+- להפיץ מחדש, למכור, להשכיר או לשווק את האפליקציה או את קוד המקור;
+- להסיר או לשנות הודעות זכויות יוצרים.
+
+היעדר אחריות
+------------
+האפליקציה מסופקת "כמות שהיא" (AS IS), ללא כל אחריות מכל סוג. בעל הזכויות
+אינו אחראי לכל נזק ישיר או עקיף הנובע מהשימוש בה.
+
+סימנים מסחריים
+--------------
+ChatGPT, Codex ו־OpenAI הם סימנים מסחריים של OpenAI. השמות מופיעים כאן אך ורק
+לתיאור תאימות. כלי זה עצמאי ובלתי רשמי, אינו קשור ל־OpenAI, אינו מאושר על ידה
+ואינו נתמך על ידה.
+
+================================================================================
+
+RTL Desktop Helper — License
+Copyright (c) 2026. All rights reserved.
+
+Grant of use
+------------
+You may download, install, and use the "RTL Desktop Helper" application free of
+charge, for personal use. This permission covers the compiled application only.
+
+Restrictions
+------------
+Except with the explicit prior written permission of the copyright holder, you
+may NOT:
+- copy, modify, translate, reverse-engineer, or create derivative works of the
+  source code;
+- redistribute, sell, rent, or commercialize the application or its source code;
+- remove or alter copyright notices.
+
+No warranty
+-----------
+The application is provided "AS IS", without warranty of any kind. The copyright
+holder is not liable for any direct or indirect damages arising from its use.
+
+Trademarks
+----------
+ChatGPT, Codex, and OpenAI are trademarks of OpenAI. These names are used only to
+describe compatibility. This is an independent, unofficial tool, not affiliated
+with, endorsed by, or supported by OpenAI.
