@@ -1,0 +1,8 @@
+# Shell scripts and build inputs must stay LF so the macOS CI runner can execute them.
+*.sh    text eol=lf
+*.js    text eol=lf
+*.yml   text eol=lf
+*.plist text eol=lf
+*.swift text eol=lf
+*.md    text eol=lf
+*.png   binary
